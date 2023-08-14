@@ -2,8 +2,8 @@
 Special Activation (SA) - is an activation that is activated by default on the "H" button and is separate from the normal game activation. It is designed to activate 1 object under the cursor or several selected ones.
 
 There are 2 types of activation:
-* SpecialActivation() - called 1 time as soon as the button is clicked.
-* SpecialActivationContinuous(sbyte state) - called while the button is holding.
+* SpecialActivation - called 1 time as soon as the button is clicked.
+* SpecialActivationContinuous - called while the button is holding.
   
 # How to use?
 To get started, add 2 interfaces to your code for convenient work.
