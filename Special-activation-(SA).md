@@ -42,6 +42,7 @@ Add interface **ISpecialActivationContinuous** to your MonoBehaviour and impleme
 0 - start, 1 time immediately when the button is down.  
 1 - retention, while the button is holding.  
 2 - end, 1 time after the button is up.  
+To get the elapsed time since the last call (deltaTime), you need to use _ContinuousActivationBehaviour.DeltaTime_.
 
 ### Example
 ```cs
