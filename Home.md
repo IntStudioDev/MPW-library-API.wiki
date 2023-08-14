@@ -3,4 +3,5 @@ All functions of the MPW library and API will be described here.
 
 * [Special activation (SA)](https://github.com/Int-team/MPW-library-API/wiki/Special-activation-(SA))
 * Windows
+* Mod menu and settings
 
