@@ -14,5 +14,5 @@ To create a window you need to use methods from MPWAPI, for example:
 ```cs
 (NormalWindowShell window, RectTransform viewport) = MPWAPI.CreateNormalWindow("Window name");
 ```
-**window** - the shell of the created window, use it to interact with the window.  
-**viewport** - the frame where you should add content, it will clip everything that goes beyond its borders.
+* window - the shell of the created window, use it to interact with the window.  
+* viewport - the frame where you should add content, it will clip everything that goes beyond its borders.
