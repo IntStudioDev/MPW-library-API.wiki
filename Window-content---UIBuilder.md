@@ -2,17 +2,17 @@
 The MPW library has a UIBuilder for easy creation of content in windows. It can be used via MPWAPI.
 
 # Most important methods
-## CreateScrollRect(Transform parent)
+## CreateScrollRect
 Creates a scrollbar.  
 **Parameters:**  
 * parent - the object to which the scrollbar will be added, usually the viewport of the window.
 
-## CreateGridLayoutGroup(Transform parent)
+## CreateGridLayoutGroup
 Creates an object that lays out its child objects into a grid. It is located in the _UIExtensions.cs_ file, as it does not use any library data.  
 **Parameters:**  
 * parent - the object to which the grid will be added, usually the viewport of the window.
 
-## CreateAdvancedButton(Transform parent, string text = null, Sprite icon = null, UnityAction buttonAction)
+## CreateAdvancedButton
 Creates a button with text and an icon (both optional).  
 **Parameters:**  
 * parent - the object to which the button will be added, usually some layout group.  
