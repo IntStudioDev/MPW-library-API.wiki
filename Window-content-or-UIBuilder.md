@@ -20,7 +20,7 @@ Creates a button with text and an icon (both optional).
 * icon (optional) - icon that shows above the text if there is an text, or exactly in the center if there is none.
 * buttonAction - action that is performed when the button is clicked.
 
-### Example
+# Example
 Creating a normal window, scrollbar, GridLayoutGroup for buttons and 10 simple buttons for example.
 ```cs
 (NormalWindowShell window, RectTransform viewport) = MPWAPI.CreateNormalWindow("Window name");
