@@ -1,6 +1,6 @@
 # Description
-The MPW library allows you to create several types of windows. 
-Window types:
+The MPW library allows you to create several types of windows.  
+**Window types:**
 * Window - the simplest window with a close button.
 * Normal window - a window with a minimize button.
 * Warning window - a small window with text.
