@@ -58,6 +58,6 @@ Special tags only work with certain types of settings and may have a value after
 ### BigInputField=bool
 The input field wiil be located below the setting, occupy its full width and be extended if necessary.
 ```cs
-[Setting(SettingCategory.General, "Setting name|*BigInputField=1")]
+[Setting(SettingCategory.General, "Setting name|*BigInputField=true")]
 public string Setting = "Veeeeeeeeeeeery BIIIIIIIIIIIIIIG striiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiing!!!!!!!!!!!!!!!!!!";
 ```
