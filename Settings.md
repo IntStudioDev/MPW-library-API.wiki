@@ -53,11 +53,10 @@ public bool Setting = false;
 ```
 
 # Special tags (in progress)
-Special tags only work with certain types of settings and may have a value after `=`. They are specified after `*` through the spaces.
-
+Special tags only work with certain types of settings and may have a value after `=`. Special tags should be in `<>` brackets.
 ### BigInputField=bool
 The input field wiil be located below the setting, occupy its full width and be extended if necessary.
 ```cs
-[Setting(SettingCategory.General, "Setting name|*BigInputField=true")]
+[Setting(SettingCategory.General, "Setting name|<BigInputField=true>")]
 public string Setting = "Veeeeeeeeeeeery BIIIIIIIIIIIIIIG striiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiing!!!!!!!!!!!!!!!!!!";
 ```
