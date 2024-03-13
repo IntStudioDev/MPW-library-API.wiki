@@ -60,6 +60,13 @@ Special tags only work with certain types of settings and may have a value after
 public string Setting = "Veeeeeeeeeeeery BIIIIIIIIIIIIIIG striiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiing!!!!!!!!!!!!!!!!!!";
 ```
 
+### Placeholder=text
+Replaces placeholder text in input field.
+```cs
+[Setting(SettingCategory.General, "Setting name|<Placeholder=width height>")]
+public Vector2 Size = new Vector2(100f, 80f);
+```
+
 ### BigInputField=bool
 The input field wiil be located below the setting, occupy its full width and be extended if necessary.
 ```cs
