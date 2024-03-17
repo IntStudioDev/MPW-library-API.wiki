@@ -52,7 +52,7 @@ Create a setting at the top of the settings (even above categories and groups):
 public bool Setting = false;
 ```
 
-# Special tags (in progress)
+# Special tags
 Special tags only work with certain types of settings and may have a value after `=`. Special tags should be in `<>` brackets.
 
 ```cs
@@ -67,7 +67,7 @@ Replaces placeholder text in input field.
 public Vector2 Size = new Vector2(100f, 80f);
 ```
 
-### BigInputField=bool
+### BigInputField=bool (in progress)
 The input field wiil be located below the setting, occupy its full width and be extended if necessary.
 ```cs
 [Setting(SettingCategory.General, "Setting name|<BigInputField=true>")]
