@@ -1,3 +1,5 @@
+# Outdated; needs to be rewritten
+
 # Description
 The MPW library allows you to create several types of windows.  
 **Window types:**
