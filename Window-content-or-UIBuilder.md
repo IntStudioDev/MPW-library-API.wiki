@@ -1,3 +1,5 @@
+# Outdated; needs to be rewritten
+
 # Description
 The MPW library has a UIBuilder for easy creation of content in windows. It can be used via MPWAPI.
 
