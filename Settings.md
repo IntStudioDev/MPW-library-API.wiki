@@ -67,7 +67,7 @@ Replaces placeholder text in input field.
 public Vector2 Size = new Vector2(100f, 80f);
 ```
 
-### BigInputField=bool (in progress)
+### BigInputField=bool (planned)
 The input field wiil be located below the setting, occupy its full width and be extended if necessary.
 ```cs
 [Setting(SettingCategory.General, "Setting name|<BigInputField=true>")]
